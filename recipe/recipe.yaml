@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.13.3"
+  version: "1.13.4"
 
 package:
   name: delvewheel
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/delvewheel/delvewheel-${{ version }}.tar.gz
-  sha256: 1275627b9dc1c89791323c5374edb44eb69d84253f73c0e89b8ba3a242eecb95
+  sha256: e86970563bb34d11e705ccadc6cec9e261f29be065aebd82448e2bf87dae509d
 
 build:
   number: 0
